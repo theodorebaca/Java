@@ -1,0 +1,115 @@
+<a href="http://translate.google.com/translate?hl=en&langpair=en|es&u=http://www.vvc.edu/" alt="espanol - translation" onClick="_gaq.push(['_trackEvent', 'Internal Links', 'Click', 'ESPANOL']);">ESPA&Ntilde;OL
+<a href="/offices/" alt="Departments and Offices On-Campus" onClick="_gaq.push(['_trackEvent', 'Internal Links', 'Click', 'DEPARTMENTS']);">DEPARTMENTS
+<a href="https://rdir.vvc.edu/dir/" alt="Directory" onClick="_gaq.push(['_trackEvent', 'Internal Links', 'Click', 'DIRECTORY']);">DIRECTORY
+<a href="/search/search.htm" alt="Site Search" onClick="_gaq.push(['_trackEvent', 'Internal Links', 'Click', 'SEARCH']);">SEARCH
+<a href="https://calendar.vvc.edu/" alt="VVC Campus Calendar" onClick="_gaq.push(['_trackEvent', 'Internal Links', 'Click', 'CALENDAR']);">CALENDAR
+<a href="/offices/student_services/spring-break-2016-services.shtml"><img src="/img/2016-spring-break-banner.jpg" alt="Spring Break 2016 is April 11 through 17. View available services here..." title="Spring Break 2016 is April 11 through 17. View available services here..." data-caption="We will resume all services Monday, April 18, 2016.">
+<a href="http://denimdayinfo.org/events-actions/?event_KEY=6444"><img src="/img/denim-day-2016.jpg" alt="Denim Day is Wednesday, April 27, 2016. There is no excuse and never an invitation to rape - wear jeans to show your support. Visit the link for more information." title="Denim Day is Wednesday, April 27, 2016. There is no excuse and never an invitation to rape - wear jeans to show your support. Visit the link for more information." data-caption="Wear Jeans with a purpose on Wednesday, April 27, 2016.">
+<a href="/mars/"><img src="/img/Taking-Your-Family-To-Mars-2016.jpg" alt="Taking Your Family to the Subsurface of Mars" title="Taking Your Family to the Subsurface of Mars" data-caption="2nd Annual Lecture Series - Dr. Penelope Boston - May 5th - FREE - RSVP now!">
+<a href="/commencement/"><img src="/img/2016-Commencement-large-banner.jpg" alt="2016 Commencement is June 10th, 2016." title="2016 Commencement is June 10th, 2016." data-caption="Get more information on tickets, regalia, announcements and event details here.">
+<a href="/steps/"><img src="/img/Summer-Fall-2016-Registration-large-banner.jpg" alt="Summer 2016 Registration begins May 9th and registration for the Fall starts July 11th..." title="Summer 2016 Registration begins May 9th and registration for the Fall starts July 11th..." data-caption="Get more information on Registration Dates and Deadlines here.">
+<a href="#"><img src="/img/assessment-closure-large-banner-2015.jpg" alt="NOTICE: Due to electrical problems...the Assessment Center will be closed until Monday, September 14th." title="NOTICE: Due to electrical problems...the Assessment Center will be closed until Monday, September 14th." data-caption="Thank you for your patience as we work to fix the problem.">
+<a href="/academic_programs/stem/showcasing-student-success.shtml"><img src="/img/STEM-large-banner-2016.jpg" alt="STEM Students - We are celebrating VVC's inaugural students' scholarly work and highlighting the contributions of our faculty toward this achievement. For more information, and possibly submitting an abstract/application to present your work, submit your application online now." data-caption="Submit Your Application Online now.">
+<a href="https://calendar.vvc.edu/EventList.aspx?fromdate=3/1/2016&todate=3/31/2016&display=Month&type=public&eventidn=1127&view=EventDetails&information_id=2665"><img src="/img/TA-large-banner-2016-v2.jpg" alt="Theatre Arts Students - To Kill a Mockingbird Auditions and Available Classes" data-caption="View Details now">
+<a href="https://calendar.vvc.edu/EventList.aspx?view=EventDetails&eventidn=1035&information_id=2445&type=&syndicate=syndicate"><img src="/img/football-bowl-game-2015.jpg" alt="VVC versus Santa Monica College - American Division Championship Bowl - November 21, 2015 at 6:00 pm." data-caption="Come support your RAMS Football team this Saturday!">
+<a href="/offices/student_services/Student-Services-Hours-Spring-2016.pdf"><img src="/img/Feb-2016-Student-Services-Office-Hours.jpg" alt="Modified Office Hours for Financial Aid, Admissions and Counseling Offices. Get the PDF.">
+<a href="/offices/guidance_and_counseling/documents/2016-New-Time-for-Counseling-Appointments.pdf"><img src="/img/counseling-appointments-at-noon-starting-1-4-2016.jpg" alt="Something NEW is coming to Counseling! Appointments will be given out at NOON starting 1/4/2016. Get the PDF.">
+<a href="/academic/athletics/"><img src="/img/BLDG-71.jpg" alt="Photograph of VVC Gym" data-caption="View RAMS Athletics Events, Schedules, Rosters...">
+<a href="/rpstc"><img border="0" src="/img/RPSTC.jpg" alt="Photograph of Regional Public Safety Training Center at night" data-caption="View the Regional Public Safety Training Center Website" >
+<a href="/transfer/"><img src="/img/transfer-center.jpg" alt="Transferring to a 4-year school? Info here" data-caption="The Transfer Center can help you plan your transition...">
+<a href="/offices/facilities/docs/2015/VVC-Lower-Campus-Roadway-Construction-Alert-Number-TWO.pdf"><img src="/img/roadway-construction-large-banner-2015.jpg" alt="Lower Campus Roadway - Construction Alert - Starting July 5th | Finished by August 5th" data-caption="Download the PDF with all the details here...">
+<a href="/steps/"><img src="/img/fall-large-banner-2015.jpg" alt="Fall 2015 Priority Registration BEGINS Monday, July 13th. Check Your Registration Date on WebAdvisor starting today!" data-caption="Register for a Fall 2015 class as soon as July 13th!">
+<a href="/commencement/"><img src="/img/commencement-2015.jpg" alt="Graduation / Commencement 2015 - Information" data-caption="Graduation / Commencement 2015 - Information">
+<a href="/steps/"><img src="/img/summer-large-banner-2015.jpg" alt="Summer 2015 Session BEGINS Monday, June 22nd." data-caption="There are still open classes...">
+<a href="/offices/associated_student_body"><img src="/img/SAC.jpg" alt="Photograph of Student Activities Center at night" data-caption="View Information for Students on the ASB Website...">
+<a href="/offices/performing_art/events.shtml"><img src="/img/PAC-and-ATC.jpg" alt="Photograph looking across the campus lake at the Performing Arts Center and Advanced Technology Center" data-caption="View Upcoming Events at VVC's Performing Arts Center">
+<a href="/offices/planetarium/"><img src="/img/BLDG-31.jpg" alt="Photograph of Science Building and Planetarium" data-caption="Upcoming Events at VVC's Planetarium">
+<a href="/offices/guidance_and_counseling/"><img src="/img/BLDG-55.jpg" alt="Photograph taken in front of the Counseling and Administration Building" data-caption="Visit the Counseling Office Website">
+<a href="/offices/instruction/">Academic Programs &raquo;
+<a href="https://rdir.vvc.edu/dir/rDirectory.aspx">Searchable Directory
+<a href="/offices/instruction/"><em>Academic Divisions <strong>&raquo;</strong></em>
+<a href="/academic_programs/hsps/">Health Sciences &amp; Public Safety
+<a href="/academic_programs/hal/">Humanities, Arts, Soc. Sci.
+<a href="/academic_programs/stem/">Sci., Tech., Engineering &amp; Math
+<a href="/offices/instruction/">Office of Instruction
+<a href="/offices/student_services/">Student Services &raquo;
+<a href="/offices/student_services/student-support-services.shtml"><strong>Student Support Services</strong>
+<a href="/offices/president/about_campus.shtml">About Our Campus
+<a href="/offices/admissions-records/">Admissions &amp; Records
+<a href="/schedule/online/blackboard_login.shtml">Blackboard Online Classes
+<a href="http://www.vvcrams.com">Bookstore
+<a href="http://www.vvc.edu/offices/fiscal_services/bursars-office.shtml">Bursar's Office
+<a href="/schedule/catalogs.shtml">College Catalogs
+<a href="/offices/financial-aid/">Financial Aid
+<a href="/offices/guidance_and_counseling/">Counseling
+<a href="/library/">Library
+<a href="/schedule/">Schedule of Classes
+<a href="http://google.com/a/student.vvc.edu">Student E-Mail
+<a href="/veterans/">Veterans
+<a href="https://webadvisor.vvc.edu">WebAdvisor
+<a href="/staff/">Faculty &amp; Staff &raquo;
+<a href="#"><em>Online Services <strong>&raquo;</strong></em>
+<a href="https://bboc.vvc.edu/webapps/login/">Blackboard Login
+<a href="http://www.curricunet.com/victorvalley/">CurricUNET Login
+<a href="https://cas.vvc.edu/owa">Outlook WebAccess
+<a href="http://opras.com/vvc/">OPRA Login
+<a href="https://rdir.vvc.edu/pwd">Password Self-Service
+<a href="https://absolute.vvc.edu">Absolute Login
+<a href="https://portal.vvc.edu">SharePoint Login
+<a href="https://webadvisor.vvc.edu/WA/WA">WebAdvisor Login
+<a href="/offices/admin-services/">Administrative Services
+<a href="/offices/cfie/">Ctr. for Inst. Excellence (<strong>CFIE</strong>)
+<a href="/offices/technical_services/">Computing Resources
+<a href="/offices/president/committees.shtml">Governance &amp; Committees
+<a href="/offices/president/bp.shtml">Board Policies
+<a href="/offices/president/ap.shtml">Administrative Procedures
+<a href="/offices/oie/research_home.shtml">Institutional Research
+<a href="/offices/staffdev/">Emp. Professional Dev.
+<a href="/offices/faculty-services/faculty-senate/">Academic Senate
+<a href="#">Parents &amp; Visitors &raquo;
+<a href="#"><em>Quick Shortcuts <strong>&raquo;</strong></em>
+<a href="/academic/athletics/">RAMS Athletics
+<a href="http://www.vvcrams.com">RAMS Bookstore
+<a href="/offices/career-center/">Career/Transfer Center
+<a href="http://vvcforme.com">Community Education
+<a href="http://skills360.net">Contract Education
+<a href="http://agency.governmentjobs.com/vvc/">Job Opportunities
+<a href="/offices/oie/research_home.shtml">VVC Fact Books
+<a href="/library/">VVC Library
+<a href="/offices/president/about_campus.shtml">About VVC
+<a href="/calendar.htm">Academic Calendar
+<a href="/offices/oie/accreditation/accreditation.shtml">Accreditation
+<a href="/maps/">Campus Maps &amp; Directions
+<a href="http://www.vvcfoundation.com">Giving to VVC
+<a href="http://www.vvcfoundation.com">VVC Foundation
+<a href="http://feeds2.feedburner.com/CampusNewsAndEvents">Click here to view the full list of VVC Campus News and Events posts!
+<a href="https://calendar.vvc.edu">[ VIEW ALL EVENTS ]
+<a href="https://calendar.vvc.edu/calendar">Click here to view the VVC Events Calendar now!
+<a href="/form1098-T.htm" onClick="window.open('http://www.vvc.edu/form1098-T.htm', 'myWin', 'resizable=yes,toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=no, width=960, height=720'); return false;">Get your <strong>IRS Form 1098-T</strong>
+<a href="/frequently-asked-questions/"  onClick="_gaq.push(['_trackEvent', 'Internal Links', 'Click', 'Questions? Ask the Ram']);" target="_blank"><strong>HAVE QUESTIONS?</strong> Ask the RAM...
+<a href="/offices/admissions-records/list-of-open-classes.shtml" onClick="_gaq.push(['_trackEvent', 'Internal Links', 'Click', 'List of Open Classes Page']);">LIST OF OPEN CLASSES
+<a href="/schedule/online/blackboard_login.shtml" onClick="_gaq.push(['_trackEvent', 'Internal Links', 'Click', 'Enrolled in Online Classes? Click Here...']);"><strong>BLACKBOARD</strong> / ONLINE CLASSES
+<a href="/book-rental/" onClick="_gaq.push(['_trackEvent', 'External Links', 'Click', 'Textbooks 75% Off']);"><strong>RENT TEXTBOOKS</strong>. <em>SAVE 75%</em>
+<a href="http://www.vvcforme.com" onClick="_gaq.push(['_trackEvent', 'External Links', 'Click', 'VVC For Me.com']);">COMMUNITY EDUCATION CLASSES
+<a href="#" onClick="window.open('https://webprod.cccco.edu/npc/991/npcalc.htm', 'myWin', 'resizable=no,toolbar=no,location=yes,directories=no,status=no,menubar=no,scrollbars=yes, width=810, height=910'); return false; _gaq.push(['_trackEvent', 'External Links', 'Click', 'Net Price Calculator']);">COLLEGE COST ESTIMATOR
+<a href="/schedule/" onClick="_gaq.push(['_trackEvent', 'Internal Links', 'Click', 'Download the Class Schedule']);">Download the Class Schedule here
+<a href="/offices/student_services/student-email-how-to-login.shtml" onClick="_gaq.push(['_trackEvent', 'Internal Links', 'Click', 'How to Login to Student Email']);"><strong>STUDENT EMAIL:</strong> How to Login
+<a href="/videos/StudentFAQs-w-captions/" onClick="_gaq.push(['_trackEvent', 'Internal Links', 'Click', 'WebAdvisor Video Tutorials']);">How to use WebAdvisor Video Tutorials
+<a href="/schedule/catalogs.shtml" onClick="_gaq.push(['_trackEvent', 'Internal Links', 'Click', 'College Catalogs']);">COLLEGE CATALOGS
+<a href="/offices/technical_services/new-web-services.shtml" onClick="_gaq.push(['_trackEvent', 'Internal Links', 'Click', 'How to Use VVC's New Web Services']);">Web Services Login &amp; Information
+<a href="http://www.vvc.edu/TeachersRHeroes.htm" onClick="_gaq.push(['_trackEvent', 'Internal Links', 'Click', 'Teachers R Heroes']);"><strong>TEACHERS &quot;R&quot; HEROES</strong>
+<a href="/forms/" onClick="_gaq.push(['_trackEvent', 'Internal Links', 'Click', 'Download Student Forms']);">STUDENT FORMS CENTER
+<a href="VVC_Student_ID-Number_Instructions.pdf" onClick="_gaq.push(['_trackEvent', 'Internal Links', 'Click', 'Need Your Student ID Number PDF']);">Get YOUR Student ID Number
+<a href="/offices/admissions-records/apply-for-admission-online.shtml" onClick="_gaq.push(['_trackEvent', 'External Links', 'Click', 'Apply For Admission']);">APPLY FOR ADMISSION
+<a href="/offices/admissions-records/nstudents.shtml" onClick="_gaq.push(['_trackEvent', 'Internal Links', 'Click', 'Steps to Enrollment for New Students']);">STEPS FOR NEW STUDENTS
+<a href="https://appointments.vvc.edu/eSARS/Assessment/eSARS.asp" onClick="_gaq.push(['_trackEvent', 'External Links', 'Click', 'Schedule an Assessment Test']);">SCHEDULE AN ASSESSMENT TEST
+<a href="https://webadvisor.vvc.edu/WA/WA?CONSTITUENCY=WBAP&APP%20=ST&type=P&pid=ST-XWESTS12A" onClick="_gaq.push(['_trackEvent', 'External Links', 'Click', 'View Course Offerings Button']);">VIEW COURSE OFFERINGS
+<a href="/offices/admissions-records/graduation.shtml" onClick="_gaq.push(['_trackEvent', 'Internal Links', 'Click', 'Graduation Application Deadline']);">GRADUATION INFORMATION
+<a href="Javascript:startFACTS()" onClick="_gaq.push(['_trackEvent', 'External Links', 'Click', 'Monthly Payment Plan']);">MONTHLY PAYMENT PLAN
+<a href="http://www.vvc.edu/offices/student_services/drop-for-non-payment-of-fees.shtml"><strong>POLICY</strong> : <em>Fees due 5 days after registration</em>
+<a href="mailto:webmaster@vvc.edu">Contact Webmaster</a> &#149; <a href="http://www.accjc.org/">Accredited by <em>Accrediting Commission for Community and Junior Colleges</em>
+<a href="http://facebook.com/VictorValleyCollege"  onClick="_gaq.push(['_trackEvent', 'Social Links', 'Click', 'Facebook']);"><img src="/images/social/Facebook.png" alt="Connect with VVC on Facebook" border="0" height="25" width="25" />
+<a href="https://twitter.com/vvc_schedule"  onClick="_gaq.push(['_trackEvent', 'Social Links', 'Click', 'Twitter']);" ><img src="/images/social/Twitter.png" alt="Connect with VVC on Twitter" border="0" height="25" width="25" />
+<a href="http://www.youtube.com/channel/UCV_Psok3U0BhOf7Yjs2in3Q"  onClick="_gaq.push(['_trackEvent', 'Social Links', 'Click', 'YouTube']);" ><img src="/images/social/YouTube.png" alt="Connect with VVC on YouTube" border="0" height="25" width="25" />
+<a href="https://plus.google.com/104163914028718507377/posts"  onClick="_gaq.push(['_trackEvent', 'Social Links', 'Click', 'Google Plus']);" ><img src="/images/social/GooglePlus.png" alt="Connect with VVC on Google Plus" border="0" height="25" width="25" />
+<a href="http://feeds.feedburner.com/PublicInfoOffice-PressRoom"  onClick="_gaq.push(['_trackEvent', 'Social Links', 'Click', 'RSS Blog Feed']);" ><img src="/images/social/RSS.png" alt="Connect with VVC via RSS feed" border="0" height="25" width="25" />
